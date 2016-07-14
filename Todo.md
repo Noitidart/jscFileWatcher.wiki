@@ -2,3 +2,6 @@ This is for the DESIGN DECISIOn change as of commit - https://github.com/Noitida
 
 ### Perf Enhancements
 * [ ] Move the `gfile` and `mon` calls from mainthread to worker, and send to mainthread just the `strOfPtr`.
+
+### Wishlist
+* [ ] See if its possible to get Gio working from ChromeWorker, I didn't look deep into it, but with my mainthread method simply ported to worker it would crash. as of jul 14, 2016. should ldb/gdb this and see if its the callback issue.
