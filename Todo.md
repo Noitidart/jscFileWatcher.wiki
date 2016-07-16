@@ -6,6 +6,3 @@ This is for the DESIGN DECISION change as of commit - https://github.com/Noitida
 
 ### Wishlist
 * [ ] See if its possible to get Gio working from ChromeWorker, I didn't look deep into it, but with my mainthread method simply ported to worker it would crash. as of jul 14, 2016. should ldb/gdb this and see if its the callback issue.
-
-### Todo
-* [ ] Cap GIO to watching 64 paths per watcher
