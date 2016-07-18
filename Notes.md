@@ -16,6 +16,10 @@ This is for the DESIGN DECISION change as of commit - https://github.com/Noitida
 ### Perf Enhancements
 * [ ] Move the `gfile` and `mon` calls from mainthread to worker, and send to mainthread just the `strOfPtr`.
 * [ ] For Windows, figure out why I'm having to wait 1s between removing last path and terminating that poll worker
+* [ ] Verify the watcher limits, currently I think there is only limit per thread, and even if that is, i need to get the tread limit for non-win platforms, `fsnotify` repo had this comment:
+
+    > Linux: /proc/sys/fs/inotify/max_user_watches contains the limit, reaching this limit results in a "no space left on device" error.
+    > BSD / OSX: sysctl variables "kern.maxfiles" and "kern.maxfilesperproc", reaching these limits results in a "too many open files" error.
 
 ### Wishlist
 * [ ] See if its possible to get Gio working from ChromeWorker, I didn't look deep into it, but with my mainthread method simply ported to worker it would crash. as of jul 14, 2016. should ldb/gdb this and see if its the callback issue.
